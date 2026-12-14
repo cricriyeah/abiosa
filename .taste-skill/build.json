@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://localhost:3000/",
+ "root": null,
+ "kind": "service",
+ "category": "congreso internacional sobre vida del suelo",
+ "primary": "Unirme a la lista de espera",
+ "rounds": 3,
+ "start": "2026-12-14T22:22:53.469Z",
+ "by": "gate.mjs --start"
+}

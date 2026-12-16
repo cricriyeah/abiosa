@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS waitlist (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  email VARCHAR(200) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,
+  profile VARCHAR(60) NOT NULL,
+  organization VARCHAR(160) NOT NULL DEFAULT '',
+  created_at DATETIME NOT NULL COMMENT 'UTC',
+  UNIQUE KEY email_profile (email, profile)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
